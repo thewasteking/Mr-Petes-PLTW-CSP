@@ -10,6 +10,7 @@ I - Some Legal Housekeeping (I know it's boring!)
 - GitHub is a registered trademark of Microsoft Corporation. All rights reserved.
 
 'All Persons Fictitious' Disclaimer for PLTW Activity 1.2.2 (because it uses names in a leaderboard, I know it IS boring legal housekeeping too):
+
 This is a work of fiction. Names, characters, places, and events are either products of the author's imagination or used fictitiously, and any resemblance to actual persons or events is purely coincidental.
 
 II - What is this repository?
